@@ -1,0 +1,43 @@
+data,categoria,porcoes_preparadas,porcoes_vendidas,custo_unitario_cent
+2026-01-01,Prato principal,47,46,350
+2026-01-01,Sopa,19,15,110
+2026-01-01,Sobremesa,18,15,180
+2026-01-02,Prato principal,39,38,350
+2026-01-02,Sopa,29,21,110
+2026-01-02,Sobremesa,16,10,180
+2026-01-03,Prato principal,37,37,350
+2026-01-03,Sopa,20,17,110
+2026-01-03,Sobremesa,18,10,180
+2026-01-04,Prato principal,46,46,350
+2026-01-04,Sopa,27,24,110
+2026-01-04,Sobremesa,25,17,180
+2026-01-05,Prato principal,43,40,350
+2026-01-05,Sopa,26,22,110
+2026-01-05,Sobremesa,15,13,180
+2026-01-06,Prato principal,43,38,350
+2026-01-06,Sopa,23,21,110
+2026-01-06,Sobremesa,18,13,180
+2026-01-07,Prato principal,38,37,350
+2026-01-07,Sopa,25,24,110
+2026-01-07,Sobremesa,20,15,180
+2026-01-08,Prato principal,46,42,350
+2026-01-08,Sopa,19,12,110
+2026-01-08,Sobremesa,23,22,180
+2026-01-09,Prato principal,43,42,350
+2026-01-09,Sopa,27,23,110
+2026-01-09,Sobremesa,25,20,180
+2026-01-10,Prato principal,46,43,350
+2026-01-10,Sopa,20,20,110
+2026-01-10,Sobremesa,25,22,180
+2026-01-11,Prato principal,41,40,350
+2026-01-11,Sopa,22,21,110
+2026-01-11,Sobremesa,21,17,180
+2026-01-12,Prato principal,44,39,350
+2026-01-12,Sopa,21,16,110
+2026-01-12,Sobremesa,20,17,180
+2026-01-13,Prato principal,47,43,350
+2026-01-13,Sopa,29,28,110
+2026-01-13,Sobremesa,24,22,180
+2026-01-14,Prato principal,45,42,350
+2026-01-14,Sopa,21,14,110
+2026-01-14,Sobremesa,21,17,180
