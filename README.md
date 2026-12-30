@@ -14,6 +14,11 @@ Sou técnico especializado para formação no Agrupamento de Escolas de Silves S
 - **Formação académica:** tecnólogo em Análise e Desenvolvimento de Sistemas, com reconhecimento em Portugal ao nível 5 do Quadro Nacional de Qualificações (QNQ) (Curso Técnico Superior Profissional, CTeSP); pós-graduação em Direito e Tecnologia; licenciatura em Engenharia Informática no IADE – Universidade Europeia, em curso.
 - **Colaboração europeia:** membro da rede eTwinning, com interesse em projetos de inovação educativa e transformação digital.
 
+## Portefólio tecnológico / Technical portfolio
+
+- [Análise de dados na restauração | Restaurant data analytics](portfolio-dados/README.md) — exemplo didático bilingue com Python, SQLite, SQL (Structured Query Language) e integração com Excel/Power BI (Business Intelligence). Dados integralmente simulados; preparado com apoio de IA, para revisão e utilização formativa.
+- [DEV Community — perfil tecnológico internacional](https://dev.to/felipealexandresouza)
+
 ## Publicações e investigação
 
 - **2016 — Iniciação científica em realidade virtual aplicada ao ensino da nanociência e nanotecnologia**, Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP). [Registo institucional do projeto](https://bri.ifsp.edu.br/index.php/ini-cien/nossos-projetos/pibifsp/2016).
